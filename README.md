@@ -27,11 +27,3 @@ I have made extensive use of GenAI to help me better understand various aspects 
 
 **Link to all notebooks**  
 https://drive.google.com/drive/folders/1Wj5cav4BpK26SQLI6cLQceALnPEk-aae?usp=sharing<br>  
-2. **Chapter 3:** Classification<br>  
-3. **Chapter 5:** Support Vector Machines<br>  
-4. **Chapter 6:** Decision Trees<br>  
-5. **Chapter 8:** Dimensionality Reduction<br>  
-6. **Chapter 10:** Artificial Neural Networks<br>  
-7. **Chapter 16:** Natural Language Processing<br>  
-
-## **Link to all notebooks**
