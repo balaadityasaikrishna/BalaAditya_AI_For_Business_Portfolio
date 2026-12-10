@@ -3,7 +3,7 @@ Applied AI for Business Learning Portfolio – Hands-On Projects
 **Applied AI Solutions for Business and Technology**<br>  
 **Bala Aditya Sai Krishna Chodavarapu**<br>  
 
-**Reflection**  
+##Reflection  
 
 By completing the various projects for each chapter, I have gained a good working knowledge of many areas and techniques of machine learning. These include classification, SVMs, decision trees, dimensionality reduction, artificial neural networks, and aspects of natural language processing. In doing so I have learnt a great deal about many different machine learning techniques and how to use them. 
 
@@ -11,11 +11,11 @@ I am now familiar with many aspects of preparing data for use, choosing relevant
 
 I have developed a foundation for approaching practical machine learning problems. I would start by gaining as much knowledge about the data as I could, then decide which techniques or models to apply, test various options, and finally analyze and report on the outcomes. As I have learned from doing the projects, a major part of the task is deciding which techniques are likely to be applicable. 
 
-**AI Statement**  
+##AI Statement  
 
 I have made extensive use of GenAI to help me better understand various aspects of ML, the meaning of error messages, resolve difficulties when implementing code, and to describe and explain various techniques. It has also been useful in helping me to make sense of output from various models. In all cases I have completed all elements of the relevant assignment, run appropriate code and analyzed and commented on the output, making use of my general knowledge and that acquired from studying each chapter. 
 
-**Projects**  
+##Projects  
 
 1. **Chapter 1: ML review**<br>  
 2. **Chapter 3: Classification**<br>  
