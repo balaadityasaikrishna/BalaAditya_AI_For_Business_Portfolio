@@ -9,7 +9,7 @@ By completing the various projects for each chapter, I have gained a good workin
 
 I am now familiar with many aspects of preparing data for use, choosing relevant features, fitting models, adjusting parameters, testing models and visualising the data and results. I have used a variety of packages, mainly in Python, and made use of Google Colab, scikit-learn, Tensorflow and Keras. 
 
-I feel that I have the background to tackle most machine learning problems. I would start by gaining as much knowledge about the data as I could, then decide which techniques or models to apply, test various options, and finally analyze and report on the outcomes. As I have learned from doing the projects, a major part of the task is deciding which techniques are likely to be applicable. 
+I have developed a foundation for approaching practical machine learning problems. I would start by gaining as much knowledge about the data as I could, then decide which techniques or models to apply, test various options, and finally analyze and report on the outcomes. As I have learned from doing the projects, a major part of the task is deciding which techniques are likely to be applicable. 
 
 **AI Statement**  
 
